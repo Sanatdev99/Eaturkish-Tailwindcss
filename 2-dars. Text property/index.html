@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat turkish</title>
+    <link href="./css/output.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" 
+    integrity="sha512-z3gLpd7yknf1Y+4F7CkU1q4ihj8K1N1V0A8l6J6Y5Q5QpVn6u5Jh2u1F2j+LxR8xZzKcV1l1iBfZ+Zk9iZHg==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" 
+  />
+</head>
+<body>
+    <!--Topbar-->
+    <div class="topbar flex justify-between items-center px-6 sm:px-10 md:px-20 lg:px-40 h-20 bg-[#BB2339] text-white">
+        <div class="logo w-[200px]">
+            <img src="./images/logo.png" alt="logo" class="w-[150px] mx-auto">
+        </div>
+        <div class="navbar flex space-x-10 items-center ">
+            <a href="#">Menu</a>
+            <a href="#">News</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#" class="border px-10 py-2 rounded-full font-bold  hover:bg-white hover:text-red-700 transition">
+                Log in
+            </a>
+        </div>
+    </div>
+
+    <!--Header-->
+    <div class="header flex justify-between items-center px-40 pt-10 pb-40 gap-[100px] bg-[#BB2339] text-white">
+        <div class="header-info w-[400px]">
+            <h3 class="font-bold mb-5">Chase The New Flavour</h3>
+            <h1 class="text-6xl font-extrabold mb-5">The Key To Fine Dining</h1>
+            <p class="text-lg mb-5">
+                Sit tellus lobortis sed senectus vivamus molestie. 
+                Condimentum volutpat morbi facilisis quam scelerisque sapien. 
+                Et, penatibus aliquam amet tellus
+            </p>
+            <button class="border px-8 py-2 rounded-full hover:bg-white hover:text-red-700 transition">
+                Explore Menu
+            </button>
+        </div>
+        <div class="header-img w-[600px]">
+            <img src="./images/header-img.png" alt="header-img">
+        </div>
+    </div>
+    <!--Dishes-->
+    <section class="dishes py-12 bg-[#F8F8F8] p-40 pb-40">
+      <div class="dishes-container max-w-6xl mx-auto px-4">
+
+        <!--Title-->
+        <h2 class="dishes-title text-red-700 mb-10 font-bold text-5xl">Popular Dishes</h2>
+        <!--Dish-cards-->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <!--Card1-->
+          <div class="dish-card bg-white p-4 border border-white rounded-lg shadow">
+            <img src="./images/card1.png" alt="Barbecue Shish kebab" class="dish-image w-full h-40 object-contain">
+            <div class="dish-content p-8 flex flex-col items-center">
+              <h3 class="dish-name text-lg font-semibold text-center">Shashlik Skewer</h3>
+              <div class="dish-rating flex justify-center mt-2 text-yellow-500">★★★★☆</div>
+              <p class="dish-price mt-2 font-bold text-red-500 text-center">$12.00</p>
+            </div>
+          </div>
+        <!--Card2-->
+          <div class="dish-card bg-white p-4 border border-white rounded-lg shadow">
+            <img src="./images/card2.png" alt="Barbecue Shish kebab" class="dish-image w-full h-40 object-contain">
+            <div class="dish-content p-8 flex flex-col items-center">
+              <h3 class="dish-name text-lg font-semibold text-center">Pitsa Skewer</h3>
+              <div class="dish-rating flex justify-center mt-2 text-yellow-500">★★★★☆</div>
+              <p class="dish-price mt-2 font-bold text-red-500 text-center">$12.00</p>
+            </div>
+          </div>
+         <!--Card3-->
+          <div class="dish-card bg-white p-4 border border-white rounded-lg shadow">
+            <img src="./images/card3.png" alt="Barbecue Shish kebab" class="dish-image w-full h-40 object-contain">
+            <div class="dish-content p-8 flex flex-col items-center">
+              <h3 class="dish-name text-lg font-semibold text-center">Burger Skewer</h3>
+              <div class="dish-rating flex justify-center mt-2 text-yellow-500">★★★★☆</div>
+              <p class="dish-price mt-2 font-bold text-red-500 text-center">$12.00</p>
+            </div>
+          </div>
+        <!--Card4-->
+          <div class="dish-card bg-white p-4 border border-white rounded-lg shadow">
+            <img src="./images/card4.png" alt="Barbecue Shish kebab" class="dish-image w-full h-40 object-contain">
+            <div class="dish-content p-8 flex flex-col items-center">
+              <h3 class="dish-name text-lg font-semibold text-center">Fri Skewer</h3>
+              <div class="dish-rating flex justify-center mt-2 text-yellow-500">★★★★☆</div>
+              <p class="dish-price mt-2 font-bold text-red-500 text-center">$12.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+   <!-- Menu Pack -->
+<section class="bg-[#F8F8F8] pt-20 pb-40 ">
+  <div class="container max-w-6xl mx-auto px-4">
+    
+    <!-- Title + Nav -->
+    <div class="menu-title flex flex-wrap justify-between gap-2 mb-8">
+      <h2 class="w-full text-3xl font-bold mb-4 text-red-700">Our Regular Menu Pack</h2>
+      <a href="#" class="border border-red-700 px-6 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">All</a>
+      <a href="#" class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">Turkish kebab</a>
+      <a href="#"class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">Hamburger kebab</a>
+      <a href="#" class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">Doner kebab</a>
+      <a href="#" class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">Shish kebab</a>
+      <a href="#" class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">French Fries Pizza</a>
+      <a href="#" class="border border-red-700 px-8 py-2 text-center rounded-full hover:bg-red-700 hover:text-white transition duration-300">Desserts</a>
+    </div>
+
+    <!-- Menu cards -->
+    <div class="menu-cards grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center sm:flex-row">
+        <img src="./images/card1.png" alt="Barbecue Shish kebab" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Barbecue Shish kebab Shashlik Skewer</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card2.png" alt="Pepperoni Pizza" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Pepperoni Pizza</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card3.png" alt="Classic Burger" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Classic Burger</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card4.png" alt="Grilled Meat with Fries" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Grilled Meat with Fries</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card1.png" alt="Barbecue Shish kebab" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Barbecue Shish kebab Shashlik Skewer</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card2.png" alt="Pepperoni Pizza" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Pepperoni Pizza</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card3.png" alt="Classic Burger" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Classic Burger</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card4.png" alt="Grilled Meat with Fries" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Grilled Meat with Fries</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card1.png" alt="Barbecue Shish kebab" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Barbecue Shish kebab Shashlik Skewer</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card2.png" alt="Pepperoni Pizza" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Pepperoni Pizza</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card3.png" alt="Classic Burger" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Classic Burger</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="menu-card bg-white border p-4 border-gray-200 shadow rounded-lg overflow-hidden hover:shadow-lg transition text-center">
+        <img src="./images/card4.png" alt="Grilled Meat with Fries" class="w-full h-40 object-cover">
+        <h3 class="font-semibold text-lg mt-4">Grilled Meat with Fries</h3>
+        <p class="text-red-500 font-bold mt-2">$12.00</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--Testimony Section-->
+<section class="bg-[#F8F8F8] mb-20 pb-20">
+  <div class="testimony text-center mx-auto max-w-[1200px]">
+    <h2 class="font-bold text-xl mb-8 pt-20">Testimony</h2>
+    <i class='bx bx-search-alt flex justify-self-end '></i>
+    <h1 class="font-bold text-5xl mb-10">Happy Customers</h1>
+
+    <!-- Testimony Cards -->
+    <div class="testimony-info grid grid-cols-3 gap-8">
+      
+      <!-- Customer 1 -->
+      <div class="testimony-item border p-6 rounded-lg text-start bg-white">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3">Maria</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="testimony-data flex text-start space-x-6 text-sm text-gray-600">
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+          <span><i class='bx bx-clock-9'></i> 11:15</span>
+          <span><i class='bx bx-eye'></i> 222</span>
+        </div>
+      </div>
+      <!-- Customer 2 -->
+      <div class="testimony-item border p-6 rounded-lg text-start bg-white">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3">John</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="testimony-data flex text-start space-x-6 text-sm text-gray-600">
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+          <span><i class='bx bx-clock-9'></i> 11:15</span>
+          <span><i class='bx bx-eye'></i> 222</span>
+        </div>
+      </div>
+
+      <!-- Customer 3 -->
+      <div class="testimony-item border p-6 rounded-lg text-start bg-white">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3">Alex</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="testimony-data flex text-start space-x-6 text-sm text-gray-600">
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+          <span><i class='bx bx-clock-9'></i> 11:15</span>
+          <span><i class='bx bx-eye'></i> 222</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--News -->
+<section class="bg-white mb-20 pb-20">
+  <div class=" text-center mx-auto max-w-[1450px] ">
+    <h2 class="font-bold text-xl mb-8 pt-20">News</h2>
+    <i class='bx bx-search-alt flex justify-self-end text-red-700 '></i>
+    <h1 class="font-bold text-5xl mb-10 text-red-500">Gericht Updates</h1>
+
+    <!-- Testimony Cards -->
+    <div class="news-info grid grid-cols-3 gap-2 mb-20">
+      
+      <!-- Customer 1 -->
+      <div class="news p-4 rounded-lg text-start bg-white">
+        <img src="./images/kabab.jpg" alt="kebab" class="w-full h-60 rounded-lg pb-5">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3 capitalize">tips for prepping and caring for your grill</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="news-data flex space-between items-center gap-40 text-sm text-gray-600">
+          <a hred="#" class="text-xl text-red-700">Read More</a>
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+        </div>
+      </div>
+       <div class="news-item p-4 rounded-lg text-start bg-white">
+        <img src="./images/kabab.jpg" alt="kebab" class="w-full h-60 rounded-lg pb-5">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3 capitalize">tips for prepping and caring for your grill</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="news-data flex space-between items-center gap-40 text-sm text-gray-600">
+          <a hred="#" class="text-xl text-red-700">Read More</a>
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+        </div>
+      </div>
+       <div class="news-item p-4 rounded-lg text-start bg-white">
+        <img src="./images/kabab.jpg" alt="kebab" class="w-full h-60 rounded-lg pb-5">
+        <h3 class="font-semibold text-2xl text-[#333333] mb-3 capitalize">tips for prepping and caring for your grill</h3>
+        <p class="text-lg font-normal mb-3">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Dignissimos delectus nobis voluptate nam blanditiis quia repellat.
+        </p>
+        <div class="news-data flex space-between items-center gap-40 text-sm text-gray-600">
+          <a hred="#" class="text-xl text-red-700">Read More</a>
+          <span><i class='bx bx-calendar-detail'></i> 06/02/2025</span>
+        </div>
+      </div>
+    </div>
+    <button class="text-center border border-red-700 px-8 p-4 rounded-full hover:bg-red-700 hover:text-white">View Button</button>
+  </div>
+</section>
+<!--Instagram section-->
+<div class="section flex justify-between items-center p-40 gap-4 bg-[#F4F4F4]">
+  <div class="instagram  flex flex-col justify-center items-start w-1/2 space-y-6">
+    <h3 class="font-bold text-xl">
+      Instagram
+    </h3>
+    <i class='bx bx-search-alt text-red-700'></i>
+    <h1 class="font-semibold text-3xl mb-5">
+      Photo Gallery
+    </h1>
+    <p class="font-normal text-lg text-gray-600 mb-5 w-full">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Volutpat mattis ipsum turpis elit elit scelerisque egestas mu.
+    </p>
+    <button class="text-gray-700 font-semibold border border-red-700 rounded-full px-8 py-2 hover:bg-red-700">
+      View More
+    </button>
+  </div>
+  <div class="instagram-img">
+    <div class="img flex w-full h-100">
+      <img src="./images/1.png" alt="soup">
+      <img src="./images/2.png" alt="soup">
+      <img src="./images/3.png" alt="soup">
+    </div>
+  </div>
+</div>
+<!--Footer -->
+<footer class="bg-[#BB2339] p-40 text-white"> 
+  <div class="footer-info grid grid-cols-3 gap-20 items-center mb-20">
+    <div class="contact-us flex flex-col">
+      <h1 class="font-semibold text-2xl mb-5">
+        Contact us
+      </h1>
+      <p class="font-normal text-gray-300 text-lg mb-3 capitalize">
+        9 W 53rd St, London, NY 10019, UK 
+      </p>
+      <span class="font-normal text-gray-300 text-lg">+1 212-344-1230</span>
+      <span class="font-normal text-gray-300 text-lg">+1 212-344-12-30</span>
+    </div>
+    <div class="footer-logo flex flex-col tex">
+      <img src="./images/logo.png" alt="logo" class="w-[336px] h-100 mb-5">
+      <p class="font-normal text-gray-300 text-lg mb-3 text-center">
+        "The best way to find yourself is to lose yourself in the service of others.”
+      </p>
+      <div class="social-icons flex justify-center gap-2">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/facebook-new.png" alt="facebook-new"/>
+        <img width="48" height="48" src="https://img.icons8.com/color/48/twitter--v1.png" alt="twitter--v1"/>
+        <img width="48" height="48" src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="instagram-new--v1"/>
+      </div>
+    </div>
+    <div class="working-hours flex flex-col">
+      <h1 class="font-semibold text-lg capitalize mb-3">working-hours</h1>
+      <p class="font-normal text-gray-300 text-lg">Monday-Friday:</p>
+      <span class="font-normal text-gray-300 text-lg mb-3">08:00 am -12:00 am</span>
+      <p class="font-normal text-gray-300 text-lg">Saturday-Sunday:</p>
+      <span class="font-normal text-gray-300 text-lg">08:00 am -12:00 am</span>
+    </div>
+    </div>
+  </div>
+  <div class="coopyright text-center font-normal text-lg">
+  <p>2022 Pop online. All Rights reserved.</p>
+</div>
+</footer>
+</body>
+</html>
